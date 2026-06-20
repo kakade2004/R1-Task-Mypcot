@@ -1,0 +1,6 @@
+@R1_Task_Mypcot_HostAddress = http://localhost:5262
+
+GET {{R1_Task_Mypcot_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
